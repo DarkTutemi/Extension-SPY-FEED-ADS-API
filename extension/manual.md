@@ -128,3 +128,4 @@ Dành cho việc kiểm tra chất lượng tương tác (thả tim, like, care,
 - **Môi trường:** Tương thích hoàn toàn với Chrome Extensions Manifest V3, Side Panel API, CDP (Chrome DevTools Protocol).
 - **Trình duyệt hỗ trợ:** Google Chrome, GPM Login Browser, Undetectable, AdsPower, Multilogin.
 - **Cơ chế chống nghẽn:** Sử dụng `activeStoreTabId` kết hợp `storeTabUpdateListener` độc lập, tự động hủy bỏ listener và dọn dẹp bộ nhớ sau khi đóng tab, tuyệt đối không gây xung đột với tab quét tự động `Video Ads Hunter`.
+
